@@ -49,8 +49,9 @@ scripts run on Node's standard library.
 ## Deploy
 
 The live site runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/).
-`npx wrangler@4 deploy` runs `node scripts/build-dist.mjs` and uploads the `dist/`
-output; `wrangler.jsonc` holds the settings and `_headers` the caching. It also
+A push to `main` deploys it. By hand, `npx wrangler@4 deploy` runs
+`node scripts/build-dist.mjs` and uploads the `dist/` output; `wrangler.jsonc`
+holds the settings and `_headers` the caching. It also
 works on any static host: upload the built files (or the source directly) next
 to `index.html`. An `.htaccess` with sensible caching and compression headers is
 included for Apache-based hosts.
