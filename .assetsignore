@@ -1,0 +1,3 @@
+# In dist for other hosts, not part of the site on Cloudflare.
+.htaccess
+DEPLOY.txt

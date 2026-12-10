@@ -9,7 +9,7 @@ Turn flag artwork into emoji-style previews for every major platform. Drop in an
 SVG, PNG, JPG, or WebP, tune it with live sliders, and export crisp PNGs — plus
 optional motion and animated GIF export.
 
-**[Live demo →](https://flag-emoji-generator.vercel.app)**
+**[Live demo →](https://flagoji.armanic.studio)**
 
 ## Features
 
@@ -48,11 +48,12 @@ scripts run on Node's standard library.
 
 ## Deploy
 
-The repo ships a `vercel.json`, so the simplest path is [Vercel](https://vercel.com/new):
-import the repository and it runs `node scripts/build-dist.mjs` and serves the
-`dist/` output. It also works on any static host — upload the built files (or the
-source directly) next to `index.html`. An `.htaccess` with sensible caching and
-compression headers is included for Apache-based hosts.
+The live site runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/).
+`npx wrangler@4 deploy` runs `node scripts/build-dist.mjs` and uploads the `dist/`
+output; `wrangler.jsonc` holds the settings and `_headers` the caching. It also
+works on any static host: upload the built files (or the source directly) next
+to `index.html`. An `.htaccess` with sensible caching and compression headers is
+included for Apache-based hosts.
 
 ## Tech notes
 

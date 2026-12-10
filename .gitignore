@@ -1,5 +1,5 @@
 .DS_Store
-.vercel/
+.wrangler/
 node_modules/
 *.log
 .env
